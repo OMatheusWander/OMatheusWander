@@ -1,38 +1,32 @@
-# README.
-## Welcome to my GitHub Profile! 👾
+<div align="center">
+  <h1>Hi there, I'm Matheus Wander 👋</h1>
+  <h3>Translating complex data into actionable business intelligence</h3>
 
-<div align="left">
-  <a href="https://github.com/Omatheuswander">
-</div> 
-  
-<div style="display: inline_block"><br>
-  <a href="https://instagram.com/omatheuswander?igshid=OGQ5ZDc2ODk2ZA=="
-    utm_medium=copy_link" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/matheus-wander/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <p>
+    <a href="https://www.linkedin.com/in/matheus-wander/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:contato.matheusws@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="https://instagram.com/omatheuswander" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  </p>
 </div>
 
-```ruby
-CONST Wander = {
-  backend: ["C++", "Python", "R Language"],
-  frontend: ["HTML", "CSS"],
-  database: ["MySQL"],
-  "cloud-server": ["AWS", " Azure"],
-  "data libraries": ["Pandas", "Numpy", "Scikit Learn", "Selenium"],
-  differences: ["Statistic", "Econometrics", "time series", "scrapping"]
-}
-```
+---
 
+## 👨‍💻 About Me
 
-## ⚡ Technologies
-<p align="center">
-	<img title="AWS" alt="AWS" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/aws.svg" width="60" height="40" style="vertical-align:down; margin:4px"/>
-	<img title="Python" alt="Python" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/python.svg" width="40" height="40" style="vertical-align:down; margin:4px"/>
-	<img title="R" alt="linux" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/r-lang.svg" width="55" style="vertical-align:down; margin:4px"/>
-	<img title="MySQL" alt="MySQL" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/mysql.svg" width="40" height="40" style="vertical-align:down; margin:4px"/>
-	<img title="Git" alt="Git" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/git.svg" width="70" height="40" style="vertical-align:down; margin:4px"/>
-	<img title="jira" alt="linux" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/jira.svg" width="40" style="vertical-align:down; margin:4px"/>
-	<img title="linux" alt="linux" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/linux-tux.svg" width="40" style="vertical-align:down; margin:4px"/>	
-	<img title="Tableau" alt="Tableau" src="https://raw.githubusercontent.com/Thomas-George-T/Thomas-George-T/master/assets/tableau.svg" width="200" style="vertical-align:down; margin:4px"/>
-  <img title="Power BI" alt="Tableau" src="https://github.com/OMatheusWander/OMatheusWander/blob/25f1981f4ec50bc76f96596bbc902eace14e317a/Power-BI-Symbol.png" width="100" style="vertical-align:down; margin:4px"/>
+I am a Data Professional with a strong foundation in Economics. Currently working as a **Market Intelligence Analyst at FIESC**, I focus on automating workflows, deploying analytics, and bridging the gap between raw data and strategic decision-making. 
 
-</p>
+I challenge the status quo by combining analytical thinking with clear communication to solve complex business problems. I am also proud to be part of the inaugural **Data Science cohort at the Federal University of Santa Catarina (UFSC)**, pioneering the future of the local data ecosystem.
+
+```python
+class MatheusWander:
+    def __init__(self):
+        self.roles = ["Market Intelligence Analyst", "Data Analyst", "Economist"]
+        self.location = "Florianópolis, SC, Brazil 🏝️"
+        self.education = {
+            "B.A.": "Economics (UFSC)",
+            "A.A.S.": "Data Science (UFSC - Inaugural Cohort)"
+        }
+        self.community = "President @ CALIA (Artificial Intelligence Academic Center)"
+
+    def deliver_value(self):
+        return "Optimizing business processes through cloud architecture, automation, and dataviz."
