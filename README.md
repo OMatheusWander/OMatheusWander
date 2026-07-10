@@ -3,9 +3,6 @@
 
 <div align="left">
   <a href="https://github.com/Omatheuswander">
-  <img aling="left" height="180em" src="https://github-readme-stats.vercel.app/api?username=OMatheusWander&show_icons=true&theme=dark"/>
-  <img aling="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMatheusWander&layout=compact&langs_count=7&theme=dark"/>
-
 </div> 
   
 <div style="display: inline_block"><br>
@@ -16,7 +13,6 @@
 
 ```ruby
 CONST Wander = {
-  pronouns: "He" | "him",
   backend: ["C++", "Python", "R Language"],
   frontend: ["HTML", "CSS"],
   database: ["MySQL"],
