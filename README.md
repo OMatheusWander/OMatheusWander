@@ -26,7 +26,7 @@ class MatheusWander:
             "B.A.": "Economics (UFSC)",
             "A.A.S.": "Data Science (UFSC - Inaugural Cohort)"
         }
-        self.community = "President @ CALIA (Artificial Intelligence Academic Center)"
+        self.community = "President @ CALIA (Academic Center)"
 
     def deliver_value(self):
         return "Optimizing business processes through cloud architecture, automation, and dataviz."
