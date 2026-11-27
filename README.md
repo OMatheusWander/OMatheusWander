@@ -1,32 +1,133 @@
-<div align="center">
-  <h1>Hi there, I'm Matheus Wander 👋</h1>
-  <h3>Translating complex data into actionable business intelligence</h3>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d3a6e,100:7aa2f7&height=200&section=header&text=Matheus%20Wander&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Economist%20%E2%80%A2%20Market%20Intelligence&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Matheus Wander"/>
+</p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/matheus-wander/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:contato.matheusws@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-    <a href="https://instagram.com/omatheuswander" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://github.com/OMatheusWander">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+decisions+%F0%9F%93%88;Market+Intelligence+Analyst+%40+FIESC;Economist+%2B+Data+Science+%40+UFSC;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Automation" alt="Typing SVG"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-wander/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:contato.matheusws@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://instagram.com/omatheuswander"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <img src="https://komarev.com/ghpvc/?username=OMatheusWander&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About me
 
-I am a Data Professional with a strong foundation in Economics. Currently working as a **Market Intelligence Analyst at FIESC**, I focus on automating workflows, deploying analytics, and bridging the gap between raw data and strategic decision-making. 
+Economist by training, data person by obsession. I work as a **Market Intelligence Analyst at [FIESC](https://fiesc.com.br)** (Federation of Industries of Santa Catarina), where I build the pipelines and dashboards that turn industry and market data into decisions.
 
-I challenge the status quo by combining analytical thinking with clear communication to solve complex business problems. I am also proud to be part of the inaugural **Data Science cohort at the Federal University of Santa Catarina (UFSC)**, pioneering the future of the local data ecosystem.
+I'm also part of the **inaugural Data Science cohort at UFSC** and **President of CALIA**, the program's student association, helping build the local data community from day one.
+
+- 🔭 **Now:** Power BI reports and data automation for market intelligence at FIESC
+- 🎓 **Studying:** Data Science at UFSC, with a B.A. in Economics (UFSC) behind it
+- 🏠 **Side quests:** automating operations for short-term rentals (smart locks, guest apps)
+- 💬 **Ask me about:** economic indicators, Power BI / DAX, pandas, turning messy spreadsheets into something useful
+- ⚡ **Fun fact:** if a task repeats three times, I write a script for it
+
+### 🧾 Code note
 
 ```python
-class MatheusWander:
-    def __init__(self):
-        self.roles = ["Market Intelligence Analyst", "Data Analyst", "Economist"]
-        self.location = "Florianópolis, SC, Brazil 🏝️"
-        self.education = {
-            "B.A.": "Economics (UFSC)",
-            "A.A.S.": "Data Science (UFSC - Inaugural Cohort)"
-        }
-        self.community = "President @ CALIA (Academic Center)"
+from dataclasses import dataclass, field
 
-    def deliver_value(self):
-        return "Optimizing business processes through cloud architecture, automation, and dataviz."
+
+@dataclass
+class MatheusWander:
+    role: str = "Market Intelligence Analyst @ FIESC"
+    location: str = "Florianópolis, SC, Brazil 🏝️"
+    education: dict = field(default_factory=lambda: {
+        "B.A. Economics": "UFSC",
+        "Data Science (inaugural cohort)": "UFSC",
+    })
+    community: str = "President @ CALIA"
+    stack: dict = field(default_factory=lambda: {
+        "analysis": ["Python", "pandas", "NumPy", "R", "SQL"],
+        "bi": ["Power BI", "DAX", "Power Query", "Excel"],
+        "build": ["TypeScript", "React", "Docker", "Git"],
+    })
+
+    def turn_data_into_decisions(self, raw_data):
+        clean = self.wrangle(raw_data)   # Python + Power Query
+        insight = self.model(clean)      # stats + economic intuition
+        return self.tell_story(insight)  # dashboards people actually open
+
+
+me = MatheusWander()
+print(f"{me.role} | always up to talk data, economics and automation")
+```
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,r,postgres,mysql,ts,react,nodejs,html,css&theme=dark" alt="Languages"/>
+  </a>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,linux,latex,supabase,vercel,tailwind&theme=dark" alt="Tools"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black" alt="DAX"/>
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge" alt="Power Query"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+</p>
+
+---
+
+## 🚀 Featured work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Retail EDA](https://github.com/OMatheusWander/Miniprojeto_MatheusWander_T8) | Data quality diagnosis, cleaning with documented decisions, and purchase behavior analysis of a retail dataset | Python · pandas · Jupyter |
+| [Data Science @ UFSC](https://github.com/OMatheusWander/CienciadeDadosUFSC) | Assignments, exercises and class material from the Data Science program | Python · Jupyter |
+| [Santander Coders 23.2](https://github.com/OMatheusWander/Coders232) | Data Engineering bootcamp work | Python · Jupyter |
+| [Data Science for Economists](https://github.com/OMatheusWander/Cienciadedadosparaeconomistas) | Class material on applying data science to economics | Python · Jupyter |
+| [Guest utility dashboard](https://github.com/OMatheusWander/conta-digital-hospede) | Web app where guests log meter readings and follow usage history | TypeScript · React |
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=OMatheusWander&show_icons=true&include_all_commits=true&count_private=true&rank_icon=default&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats and grade"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OMatheusWander&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=OMatheusWander&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=OMatheusWander&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OMatheusWander/OMatheusWander/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMatheusWander/OMatheusWander/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/OMatheusWander/OMatheusWander/output/github-snake-dark.svg" alt="Snake eating my contributions"/>
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <i>"In God we trust. All others must bring data."</i> · W. Edwards Deming
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:2d3a6e,100:1a1b27&height=120&section=footer" width="100%" alt=""/>
