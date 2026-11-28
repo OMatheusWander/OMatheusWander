@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d3a6e,100:7aa2f7&height=200&section=header&text=Matheus%20Wander&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Economist%20%E2%80%A2%20Market%20Intelligence&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Matheus Wander"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2d3a6e,100:7aa2f7&height=200&section=header&text=Matheus%20Wander&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Analytics%20Engineer%20%E2%80%A2%20Economist%20%E2%80%A2%20Market%20Intelligence&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Matheus Wander"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/OMatheusWander">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+decisions+%F0%9F%93%88;Market+Intelligence+Analyst+%40+FIESC;Economist+%2B+Data+Science+%40+UFSC;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Automation" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=640&lines=Raw+data+%E2%86%92+trusted+models+%E2%86%92+decisions;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+semantic+models;BI+as+code%3A+modeled%2C+tested%2C+versioned" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -20,14 +20,17 @@
 
 ## 👨‍💻 About me
 
-Economist by training, data person by obsession. I work as a **Market Intelligence Analyst at [FIESC](https://fiesc.com.br)** (Federation of Industries of Santa Catarina), where I build the pipelines and dashboards that turn industry and market data into decisions.
+I'm an **analytics engineer** with an economist's brain. At **[FIESC](https://fiesc.com.br)** (Federation of Industries of Santa Catarina) I work in **market intelligence**, sitting between raw industry data and the people who make decisions with it: I model the data, test it, and ship it as semantic models people can trust.
 
-I'm also part of the **inaugural Data Science cohort at UFSC** and **President of CALIA**, the program's student association, helping build the local data community from day one.
+I treat BI as code. My **Power BI semantic models** live in Git as **TMDL / PBIP** projects, so every measure, relationship and table change is reviewed, diffed and versioned like any other software. Underneath them sit **SQL** transformations, **Python** pipelines and **Databricks**.
 
-- 🔭 **Now:** Power BI reports and data automation for market intelligence at FIESC
-- 🎓 **Studying:** Data Science at UFSC, with a B.A. in Economics (UFSC) behind it
+I'm also part of the **inaugural Data Science cohort at UFSC** and **President of CALIA**, the program's student association.
+
+- 🔭 **Now:** semantic models and data pipelines for market intelligence at FIESC
+- 🧱 **How I build:** SQL + Python on Databricks → Power BI semantic models in TMDL/PBIP → Git reviews
+- 🎓 **Background:** B.A. in Economics (UFSC), Data Science at UFSC
 - 🏠 **Side quests:** automating operations for short-term rentals (smart locks, guest apps)
-- 💬 **Ask me about:** economic indicators, Power BI / DAX, pandas, turning messy spreadsheets into something useful
+- 💬 **Ask me about:** dimensional modeling, DAX, TMDL/PBIP workflows, economic indicators
 - ⚡ **Fun fact:** if a task repeats three times, I write a script for it
 
 ### 🧾 Code note
@@ -38,7 +41,7 @@ from dataclasses import dataclass, field
 
 @dataclass
 class MatheusWander:
-    role: str = "Market Intelligence Analyst @ FIESC"
+    role: str = "Analytics Engineer · Market Intelligence @ FIESC"
     location: str = "Florianópolis, SC, Brazil 🏝️"
     education: dict = field(default_factory=lambda: {
         "B.A. Economics": "UFSC",
@@ -46,19 +49,21 @@ class MatheusWander:
     })
     community: str = "President @ CALIA"
     stack: dict = field(default_factory=lambda: {
-        "analysis": ["Python", "pandas", "NumPy", "R", "SQL"],
-        "bi": ["Power BI", "DAX", "Power Query", "Excel"],
+        "engineering": ["SQL", "Python", "Databricks", "Git"],
+        "semantic_layer": ["Power BI", "DAX", "TMDL", "PBIP"],
+        "analysis": ["pandas", "NumPy", "R", "Excel"],
         "build": ["TypeScript", "React", "Docker", "Git"],
     })
 
     def turn_data_into_decisions(self, raw_data):
-        clean = self.wrangle(raw_data)   # Python + Power Query
-        insight = self.model(clean)      # stats + economic intuition
-        return self.tell_story(insight)  # dashboards people actually open
+        clean = self.transform(raw_data)      # SQL + Python on Databricks
+        model = self.semantic_model(clean)    # Power BI, versioned as TMDL
+        self.test_and_review(model)           # Git, PRs, data checks
+        return self.tell_story(model)         # dashboards people actually open
 
 
 me = MatheusWander()
-print(f"{me.role} | always up to talk data, economics and automation")
+print(f"{me.role} | always up to talk data modeling, economics and automation")
 ```
 
 ---
@@ -76,7 +81,9 @@ print(f"{me.role} | always up to talk data, economics and automation")
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/TMDL%20%2F%20PBIP-2D3A6E?style=for-the-badge&logoColor=white" alt="TMDL / PBIP"/>
   <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black" alt="DAX"/>
   <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge" alt="Power Query"/>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/>
